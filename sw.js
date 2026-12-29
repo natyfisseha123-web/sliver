@@ -1,4 +1,4 @@
-const NAME='sliver-c5b0a664',FILES=['./','index.html','app.js','web.js','inter.woff2','icon.svg','icon-180.png','icon-192.png','icon-512.png','about.html','manifest.json'];
+const NAME='sliver-e665947e',FILES=['./','index.html','app.js','web.js','inter.woff2','icon.svg','icon-180.png','icon-192.png','icon-512.png','about.html','manifest.json'];
 addEventListener('install',e=>{e.waitUntil(caches.open(NAME).then(c=>c.addAll(FILES)));skipWaiting();});
 addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==NAME).map(n=>caches.delete(n)))).then(()=>clients.claim()));});
 /* newest copy when online, saved copy when not */
